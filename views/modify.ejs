@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Post</title>
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+    <h1>Edit Post</h1>
+
+    <form action="/posts/<%= post.id %>/update" method="POST" class="form-section">
+        <input type="text" name="title" value="<%= post.title %>" required>
+        <textarea name="content" required><%= post.content %></textarea>
+        <input type="text" name="author" value="<%= post.author %>" required>
+        <button type="submit" class="btn btn-update">Update Post</button>
+    </form>
+
+    <a href="/" class="btn btn-cancel">Cancel</a>
+</body>
+</html>
